@@ -20,3 +20,6 @@ Edit `outbound/docs/config.md`.
 ## Current assumptions
 - Sending identity: **phil@ghostsop.com** (via Gmail forwarding)
 - Niche: *broad initially* (we’ll narrow to the first segment that converts)
+
+## Status
+MVP scaffold.
